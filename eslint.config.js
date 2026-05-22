@@ -36,6 +36,7 @@ export default [
       'eqeqeq': 'error',
       'no-var': 'error',
       'prefer-const': 'error',
+      'quotes': ['error', 'single', { avoidEscape: true }],
       'vue/multi-word-component-names': 'off',
       'vue/singleline-html-element-content-newline': 'off',
       'vue/max-attributes-per-line': 'off',
